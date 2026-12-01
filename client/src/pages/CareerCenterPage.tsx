@@ -6,7 +6,7 @@ export interface CareerTopic {
   id: string;
   tag: string;
   title: string;
-  /** "Month YYYY" this topic's tips/sources were last checked against current sources — bump whenever the content below actually changes (see the quarterly refresh task). */
+  /** "Month YYYY" this topic's tips/sources were last checked against current sources — bump whenever the content below actually changes (see the monthly refresh task). */
   updated: string;
   intro: string;
   tips: string[];
@@ -67,7 +67,7 @@ export const TOPICS: CareerTopic[] = [
     id: "salary-negotiation",
     tag: "03",
     title: "Salary Negotiation",
-    updated: "August 2026",
+    updated: "December 2026",
     intro:
       "Negotiating is expected, not confrontational. Over 70% of hiring managers budget for it. Pay transparency has also gone mainstream in 2026, with many postings now showing a salary range up front, giving you a stronger starting baseline. The leverage you have is highest the moment an offer is made, before you've accepted anything.",
     tips: [
@@ -75,12 +75,13 @@ export const TOPICS: CareerTopic[] = [
       "Wait for the offer stage to negotiate. Once an offer is on the table, the employer has already decided you're the right person for the role, which is your strongest leverage point.",
       "Make the case, don't just state the number. Briefly connect your ask to specific strengths and what the employer gains from your track record; candidates who counter with a clear, data backed rationale tend to see meaningfully larger increases than those who counter with a number alone.",
       "If base salary is fixed, negotiate the rest: signing bonus, extra PTO, remote/hybrid flexibility, equity, professional development budget, relocation support, or an earlier performance review all carry real value.",
-      "Know your floor going in, and be willing to walk away if an offer can't meet it. A number you'll resent in six months isn't worth taking under pressure.",
+      "Treat the offer as your biggest raise of the next year. Advertised wages are growing only about 2.5% a year against roughly 3.7% inflation, and most employers are budgeting modest raises for 2027, so a gap you accept now is hard to close later through annual increases.",
+      "Know your floor going in, and be willing to walk away if an offer can't meet it. If your number sits well above the posted range, raise it early (at the recruiter screen) rather than waiting for the offer, and don't count on an exception above the top of the band, since it can cap your future increases.",
     ],
     sources: [
       { label: "How To Negotiate Salary After a Job Offer, Indeed", url: "https://www.indeed.com/career-advice/pay-salary/how-to-negotiate-salary" },
       { label: "How to Negotiate Salary: 3 Winning Strategies, Harvard Law PON", url: "https://www.pon.harvard.edu/daily/salary-negotiations/negotiate-salary-3-winning-strategies/" },
-      { label: "How to Negotiate Salary During Your Job Search, Robert Half", url: "https://www.roberthalf.com/us/en/insights/career-development/how-to-negotiate-salary-after-getting-job-offer" },
+      { label: "Knowing When to Walk Away From Salary Negotiations, Payscale", url: "https://www.payscale.com/compensation-trends/knowing-when-to-walk-away-from-salary-negotiations" },
     ],
   },
   {
@@ -190,21 +191,21 @@ export const TOPICS: CareerTopic[] = [
     id: "industry-news",
     tag: "09",
     title: "Industry News",
-    updated: "September 2026",
+    updated: "December 2026",
     intro:
-      "The market has settled into a \"low hire, low fire\" pattern: layoffs are low and workers are staying put, but new openings are scarcer and more unevenly spread across sectors than they were a year ago. The outlook is still moving month to month, so treat any single stat as a snapshot rather than the full picture.",
+      "The market is still in a \"low hire, low fire\" pattern, with layoffs low and workers staying put, but the first signs of a turn are showing heading into 2027: job postings grew year over year in September for the first time since 2022, and economists at Indeed and Glassdoor expect pent up job switching to break loose one way or another next year. Treat any single stat as a snapshot rather than the full picture.",
     tips: [
-      "Read hiring forecasts as directional, not fixed. NACE's spring 2026 update lifted its projected increase in new college grad hiring to +5.6%, better than the more cautious outlook floated earlier in the year, so conditions have room to improve as the year goes on.",
+      "New grad hiring looks set to rebound. NACE's Job Outlook 2027 projects a median 14% increase in hiring for the class of 2027, with starting salaries expected to rise about 4.2%, and just 1% of employers say they're considering replacing entry level workers with AI, down from 11% a year earlier. Read forecasts as directional, not fixed, but the direction has improved.",
       "AI is now standard in recruiting. Most companies use it somewhere in their hiring process, from resume screening to video interview analysis, and skills based hiring (weighing what you can do over where you went to school) is now used by roughly 70% of employers, up from 65% a year earlier.",
       "Conditions vary sharply by sector, so weight industry specific advice over headline national numbers. Healthcare keeps outperforming, accounting for a large share of net job growth even though it's a small slice of total employment, while tech, media, and other white collar sectors remain well below pre pandemic posting levels with longer time to hire.",
-      "Hiring is tilting toward seniority and experience, which is part of why entry level and new grad hiring is under more pressure than headline numbers suggest, alongside the usual mix of inactive \"ghost jobs\" inflating posting counts. If you're early career, lean harder on referrals, internships, and portfolio work to stand out.",
-      "AI literacy is becoming a baseline expectation across industries, not just in technical roles. Building even light familiarity with common AI tools in your field is worth the time.",
+      "Hiring is still tilting toward seniority: senior level postings are up about 19% since January 2025 while entry level postings have fallen, alongside the usual mix of inactive \"ghost jobs\" inflating posting counts. If you're early career, lean harder on referrals, internships, and portfolio work to stand out.",
+      "AI literacy is becoming a baseline expectation across industries, not just in technical roles, and judgment matters as much as tool skill: employers rank knowing when AI should (and shouldn't) be used as the AI capability they value most in new hires.",
       "More employers are sourcing candidates through social platforms, not just traditional job boards. An active, well kept professional profile is doing more sourcing work than it used to.",
     ],
     sources: [
       { label: "10 Trends Driving The Job Market, Forbes", url: "https://www.forbes.com/sites/bryanrobinson/2026/05/07/10-trends-driving-the-job-market-2026-graduates-need-to-know/" },
-      { label: "2026 Job Outlook, Spring Update, NACE", url: "https://www.naceweb.org/research/reports/2026/job-outlook/spring-update/" },
-      { label: "2026 US Jobs & Hiring Trends Report, Indeed Hiring Lab", url: "https://hiringlab.indeed.com/2025/11/20/indeed-2026-us-jobs-hiring-trends-report/" },
+      { label: "Employers Expect Hiring, Salaries to Climb for the Class of 2027, NACE", url: "https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027" },
+      { label: "2027 U.S. Hiring and Worklife Trends Report, Indeed & Glassdoor", url: "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoor-2027-us-hiring-and-worklife-trends-report/" },
     ],
   },
 ];
