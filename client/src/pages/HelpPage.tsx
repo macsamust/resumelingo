@@ -102,6 +102,30 @@ const FAQ_ITEMS: { id: string; category: FaqCategoryId; question: string; answer
     ),
   },
   {
+    id: "link-expiration",
+    category: "sharing",
+    question: "Can I set my resume link to expire?",
+    answer: (
+      <p>
+        Yes, for <strong>Password protected</strong> links (Premium). With that visibility selected in the{" "}
+        <strong>Sharing</strong> section, you'll see an optional <strong>Link expires</strong> date and time. Once it
+        passes, the link stops working for anyone but you. Leave it blank for a link that never expires.
+      </p>
+    ),
+  },
+  {
+    id: "qr-code",
+    category: "sharing",
+    question: "Can I get a QR code for my resume?",
+    answer: (
+      <p>
+        Yes, on Professional and Premium plans. In the <strong>Sharing</strong> section, click{" "}
+        <strong>Show QR code</strong> to get a scannable code for your public link, handy for a printed resume or
+        business card.
+      </p>
+    ),
+  },
+  {
     id: "verify-before-sharing",
     category: "sharing",
     question: "Do I need to verify my email before sharing?",
@@ -283,6 +307,19 @@ const FAQ_ITEMS: { id: string; category: FaqCategoryId; question: string; answer
         asking whether you're still in your latest role. The link opens a quick page, no login needed, where you can
         pick keywords or describe a challenge, action, and result to get draft bullet points. You review and edit
         them before anything is saved. Every email includes an unsubscribe link if you'd rather not receive them.
+      </p>
+    ),
+  },
+  {
+    id: "weekly-digest",
+    category: "emails",
+    question: "Do I get an email about how many people viewed my resume?",
+    answer: (
+      <p>
+        On Professional and Premium plans, yes: a weekly digest summarizing your resume views from the past 7
+        days. If there were no views that week, no email is sent. To turn it off, uncheck{" "}
+        <strong>Weekly resume view digest</strong> under Email preferences on your Profile page, or use the
+        unsubscribe link in the email.
       </p>
     ),
   },
