@@ -2473,3 +2473,29 @@ footer { padding: 56px 0 40px; border-top: 1px solid var(--border); }
 .changelog-month-group[open] > summary::before { transform: rotate(90deg); }
 .changelog-month-count { font-size: 12px; font-weight: 600; color: var(--indigo); background: #eef2ff; padding: 2px 9px; border-radius: 999px; letter-spacing: 0; }
 .changelog-month-group .changelog-entry { margin-bottom: 14px; }
+
+/* Color accents (Dec 2026): tinted icons, card stripe, active-page bar. */
+.accent-icon { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; }
+.accent-indigo { background: #eef2ff; color: var(--indigo); }
+.accent-teal { background: #ccfbf1; color: #0f766e; }
+.accent-green { background: #dcfce7; color: #166534; }
+.accent-amber { background: #fef3c7; color: #92400e; }
+.accent-red { background: #fee2e2; color: #b91c1c; }
+.page-title { display: flex; align-items: center; gap: 12px; }
+.dash-tile .dash-icon .accent-icon svg { display: block; }
+.dash-tile .dash-icon { display: flex; justify-content: center; }
+.dash-tile .dash-icon:has(.accent-indigo) + p { color: var(--indigo); }
+.dash-tile .dash-icon:has(.accent-teal) + p { color: #0f766e; }
+.dash-tile .dash-icon:has(.accent-green) + p { color: #166534; }
+.dash-tile .dash-icon:has(.accent-amber) + p { color: #92400e; }
+.dash-tile .dash-icon:has(.accent-red) + p { color: #b91c1c; }
+.resume-item-card { position: relative; }
+.resume-item-card::before { content: ""; position: absolute; top: -1px; left: 12px; right: 12px; height: 4px; border-radius: 0 0 4px 4px; background: linear-gradient(90deg, var(--indigo) 50%, var(--teal) 50%); }
+.app-sidebar:not(.admin-sidebar) .app-sidebar-links a.active { box-shadow: inset 3px 0 0 var(--indigo); border-radius: 0 10px 10px 0; }
+.builder-progress-fill.is-complete { background: #16a34a; }
+.job-app-card { border-left: 4px solid var(--border); }
+.job-app-card-applied { border-left-color: #1d4ed8; }
+.job-app-card-interviewing { border-left-color: #d97706; }
+.job-app-card-offer { border-left-color: #047857; }
+.job-app-card-rejected { border-left-color: #b91c1c; }
+.job-app-card-withdrawn { border-left-color: #64748b; }

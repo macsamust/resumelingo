@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { FormEvent, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/layout/AppShell";
@@ -30,7 +31,7 @@ function ThankYouLetterLocked() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Thank-You Letter</h1>
+        <h1 className="page-title"><AccentIcon name="heart" tone="teal" />Thank-You Letter</h1>
       </div>
       <div className="empty-state">
         <div className="poly-row" style={{ justifyContent: "center" }}>
@@ -108,7 +109,7 @@ export function ThankYouLetterPage() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Thank-You Letter</h1>
+        <h1 className="page-title"><AccentIcon name="heart" tone="teal" />Thank-You Letter</h1>
       </div>
       <p className="hero-note" style={{ marginBottom: 20 }}>
         Fill in a few details about who you're writing to, and get a ready to send thank-you note. Nothing here is

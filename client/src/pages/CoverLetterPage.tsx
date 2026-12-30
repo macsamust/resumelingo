@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { FormEvent, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/layout/AppShell";
@@ -23,7 +24,7 @@ function CoverLetterLocked() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Cover Letter</h1>
+        <h1 className="page-title"><AccentIcon name="letter" tone="indigo" />Cover Letter</h1>
       </div>
       <div className="empty-state">
         <div className="poly-row" style={{ justifyContent: "center" }}>
@@ -131,7 +132,7 @@ export function CoverLetterPage() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Cover Letter</h1>
+        <h1 className="page-title"><AccentIcon name="letter" tone="indigo" />Cover Letter</h1>
       </div>
       <p className="hero-note" style={{ marginBottom: 20 }}>
         Pick a resume to base this on, add the company and role you're targeting, and get a ready to send cover

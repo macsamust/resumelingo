@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { FormEvent, useState } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/layout/AppShell";
@@ -18,7 +19,7 @@ function CareerCoachLocked() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Ask Poly</h1>
+        <h1 className="page-title"><AccentIcon name="chat" tone="indigo" />Ask Poly</h1>
       </div>
       <div className="empty-state">
         <div className="poly-row" style={{ justifyContent: "center" }}>
@@ -74,7 +75,7 @@ export function CareerCoachPage() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Ask Poly, your Career Coach</h1>
+        <h1 className="page-title"><AccentIcon name="chat" tone="indigo" />Ask Poly, your Career Coach</h1>
       </div>
       <p className="hero-note" style={{ marginBottom: 20 }}>
         Ask about salary negotiation, interview prep, or which certifications to pursue. Nothing here is saved.

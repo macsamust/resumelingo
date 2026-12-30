@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { AppShell } from "../components/layout/AppShell";
@@ -216,6 +217,9 @@ export function DashboardPage() {
 
   // Color-coded threshold for the "My Resumes" card strength tag — matches
   // the green/amber/red bands already used for ATS Check pass/fail styling.
+  // Same thresholds as strengthTagClass below, for the tile's icon circle.
+  const strengthTone = (score: number) => (score >= 80 ? "green" : score >= 50 ? "amber" : "red");
+
   const strengthTagClass = (score: number): string => {
     if (score >= 80) return "strength-tag-high";
     if (score >= 50) return "strength-tag-medium";
@@ -255,12 +259,12 @@ export function DashboardPage() {
 
       <div className="dashboard-grid" style={{ marginBottom: 12 }}>
         <div className="dash-tile">
-          <div className="dash-icon">📁</div>
+          <div className="dash-icon"><AccentIcon name="folder" /></div>
           <p>{summary.myResumes.length} Resume{summary.myResumes.length === 1 ? "" : "s"}</p>
         </div>
         {showViewsAndStrengthTiles && (
           <div className="dash-tile">
-            <div className="dash-icon">👀</div>
+            <div className="dash-icon"><AccentIcon name="eye" tone="teal" /></div>
             <p>{summary.resumeViews} Total Views</p>
           </div>
         )}
@@ -279,12 +283,12 @@ export function DashboardPage() {
           // different places on different pages is fine once each says
           // plainly what it measures.
           <div className="dash-tile" title="How much of your profile you've filled in — guided answers, a written summary, generated bullets. Different from the editor's ATS Health Score, which checks resume structure.">
-            <div className="dash-icon">💪</div>
+            <div className="dash-icon"><AccentIcon name="activity" tone={strengthTone(summary.profileStrengthScore)} /></div>
             <p>{summary.profileStrengthScore}% Strength Score</p>
           </div>
         )}
         <div className="dash-tile">
-          <div className="dash-icon">⚙️</div>
+          <div className="dash-icon"><AccentIcon name="star" tone="amber" /></div>
           <p>
             {summary.subscription.planName}:{" "}
             {summary.subscription.unlimited

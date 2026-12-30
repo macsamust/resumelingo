@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { FormEvent, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/layout/AppShell";
@@ -84,7 +85,7 @@ function JobApplicationsLocked() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Application Tracker</h1>
+        <h1 className="page-title"><AccentIcon name="list" tone="teal" />Application Tracker</h1>
       </div>
       <div className="empty-state">
         <div className="poly-row" style={{ justifyContent: "center" }}>
@@ -293,7 +294,7 @@ export function JobApplicationsPage() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Application Tracker</h1>
+        <h1 className="page-title"><AccentIcon name="list" tone="teal" />Application Tracker</h1>
         <span className="app-page-head-count">
           {applications.length}
           {limit !== null ? ` / ${limit}` : ""} tracked
@@ -418,7 +419,7 @@ export function JobApplicationsPage() {
             // just be rejected.
             const allowedNext = ALLOWED_NEXT_STATUSES[a.status];
             return (
-              <div className="resume-card job-app-card" key={a.id}>
+              <div className={`resume-card job-app-card job-app-card-${a.status}`} key={a.id}>
                 <div className="job-app-card-head">
                   <div>
                     <h3>

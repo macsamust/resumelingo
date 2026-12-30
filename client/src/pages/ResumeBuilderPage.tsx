@@ -424,7 +424,7 @@ export function ResumeBuilderPage() {
             </div>
             <div className="builder-progress-track">
               <div
-                className="builder-progress-fill"
+                className={`builder-progress-fill${((sectionProgress.requiredComplete / Math.max(1, sectionProgress.requiredTotal)) * 100) >= 100 ? " is-complete" : ""}`}
                 style={{ width: `${(sectionProgress.requiredComplete / Math.max(1, sectionProgress.requiredTotal)) * 100}%` }}
               />
             </div>

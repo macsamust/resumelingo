@@ -1,3 +1,4 @@
+import { AccentIcon } from "../components/common/AccentIcon";
 import { FormEvent, useEffect, useState } from "react";
 import { AppShell } from "../components/layout/AppShell";
 import { ConfirmDialog } from "../components/common/ConfirmDialog";
@@ -163,7 +164,7 @@ export function ProfilePage() {
   return (
     <AppShell>
       <div className="app-page-head">
-        <h1>Profile</h1>
+        <h1 className="page-title"><AccentIcon name="user" tone="indigo" />Profile</h1>
       </div>
 
       <div className="builder-panel" style={{ maxWidth: 520, marginBottom: 28 }}>
