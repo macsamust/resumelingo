@@ -168,7 +168,7 @@ export function ProfilePage() {
       </div>
 
       <div className="builder-panel" style={{ maxWidth: 520, marginBottom: 28 }}>
-        <h2>Your details</h2>
+        <h2 className="page-title"><AccentIcon name="user" tone="indigo" />Your details</h2>
         {profileError && <div className="form-error">{profileError}</div>}
         {profileSuccess && <div className="empty-state">Profile updated.</div>}
         <form onSubmit={onSaveProfile}>
@@ -198,7 +198,7 @@ export function ProfilePage() {
       </div>
 
       <div className="builder-panel" style={{ maxWidth: 520, marginBottom: 28 }}>
-        <h2>Change password</h2>
+        <h2 className="page-title"><AccentIcon name="lock" tone="teal" />Change password</h2>
         {passwordError && <div className="form-error">{passwordError}</div>}
         {passwordSuccess && <div className="empty-state">Password changed.</div>}
         <form onSubmit={onChangePassword}>
@@ -225,7 +225,7 @@ export function ProfilePage() {
       </div>
 
       <div className="builder-panel" style={{ maxWidth: 520, marginBottom: 28 }}>
-        <h2>Sessions</h2>
+        <h2 className="page-title"><AccentIcon name="shield" tone="amber" />Sessions</h2>
         {revokeError && <div className="form-error">{revokeError}</div>}
         <p className="modal-message">
           If you think a device or browser still has you signed in somewhere you don't recognize, you can sign out
@@ -242,7 +242,7 @@ export function ProfilePage() {
       </div>
 
       <div className="builder-panel" style={{ maxWidth: 520, marginBottom: 28 }}>
-        <h2>Subscription</h2>
+        <h2 className="page-title"><AccentIcon name="card" tone="green" />Subscription</h2>
         <div className="field">
           <label>Subscription plan</label>
           <input value={user.plan.name} disabled />
@@ -286,7 +286,7 @@ export function ProfilePage() {
 
       {(user.subscriptionTier === "professional" || user.subscriptionTier === "premium") && (
         <div className="builder-panel" style={{ maxWidth: 520, marginTop: 28 }}>
-          <h2>Email preferences</h2>
+          <h2 className="page-title"><AccentIcon name="bell" tone="teal" />Email preferences</h2>
           {digestError && <div className="form-error">{digestError}</div>}
 
           <div className="field">
