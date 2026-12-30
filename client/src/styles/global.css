@@ -2499,3 +2499,7 @@ footer { padding: 56px 0 40px; border-top: 1px solid var(--border); }
 .job-app-card-offer { border-left-color: #047857; }
 .job-app-card-rejected { border-left-color: #b91c1c; }
 .job-app-card-withdrawn { border-left-color: #64748b; }
+/* Deactivated share link: grey the card. Text and buttons stay full strength. */
+.resume-item-card.is-inactive { background: #eef0f4; border-color: #cbd5e1; }
+.resume-item-card.is-inactive::before { background: #94a3b8; }
+.resume-item-card.is-inactive .btn-ghost, .resume-item-card.is-inactive .resume-active-toggle-row { border-color: #cbd5e1; }

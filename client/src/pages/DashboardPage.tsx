@@ -359,7 +359,7 @@ export function DashboardPage() {
       ) : (
         <div className="resume-list-grid" style={{ marginBottom: isPremium ? 36 : 0 }}>
           {summary.myResumes.map((r) => (
-            <div className="resume-item-card" key={r.id}>
+            <div className={`resume-item-card${(isProfessional || isPremium) && !r.active ? " is-inactive" : ""}`} key={r.id}>
               <div className="resume-item-tags">
                 <span className="visibility-tag">{CARD_VISIBILITY_LABEL[r.visibility] ?? r.visibility}</span>
                 <span className="resume-template-tag">Template: {r.template?.name ?? r.templateKey}</span>
